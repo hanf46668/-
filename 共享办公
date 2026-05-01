@@ -1,0 +1,36 @@
+workspace-booking-app/
+├── frontend/                 # 前端代码
+│   ├── public/              # 静态资源
+│   ├── src/
+│   │   ├── components/      # 公共组件
+│   │   ├── pages/           # 页面组件
+│   │   ├── services/        # API服务
+│   │   ├── store/           # 状态管理
+│   │   ├── utils/           # 工具函数
+│   │   └── index.tsx        # 入口文件
+│   └── package.json
+│
+├── backend/                 # 后端代码
+│   ├── src/
+│   │   ├── controllers/     # 控制器
+│   │   ├── models/         # 数据模型
+│   │   ├── routes/         # 路由定义
+│   │   ├── middlewares/    # 中间件
+│   │   ├── services/       # 业务逻辑
+│   │   ├── utils/          # 工具函数
+│   │   └── app.ts          # 入口文件
+│   └── package.json
+│
+├── shared/                 # 共享代码
+│   ├── types/              # TypeScript类型定义
+│   └── utils/              # 共享工具函数
+│
+├── docs/                   # 项目文档
+│   ├── api.md              # API文档
+│   ├── database.md         # 数据库设计
+│   └── architecture.md     # 架构设计
+│
+├── .github/                # GitHub配置
+│   └── workflows/          # CI/CD工作流
+│
+└── README.md               # 项目说明
